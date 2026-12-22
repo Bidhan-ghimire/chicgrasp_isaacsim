@@ -3,6 +3,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968584593 "Add a public thumbs-up reaction to this project's comment")
 
 ![chicgrasp_isaaclab workflow](docs/diagrams/TUTORIAL_FLOWCHART_d72ed720.png)
 

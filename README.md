@@ -1,5 +1,9 @@
 # Sim replication of ChicGrasp
 
+[![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
+[![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
+[![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/chicgrasp_isaacsim/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/chicgrasp_isaacsim)
+
 ![chicgrasp_isaaclab workflow](docs/diagrams/TUTORIAL_FLOWCHART_d72ed720.png)
 
 This repository is a partial simulation replication of:
